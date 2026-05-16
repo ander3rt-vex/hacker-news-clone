@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hacker News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="header-nav" aria-label="Main navigation">
+      <div class="header-left">
+        <a href="/" class="logo" aria-label="Hacker News home">
+          <span class="logo-box" aria-hidden="true">Y</span>
+        </a>
+        <a href="/" class="site-name">Hacker News</a>
+        <ul class="nav-links" role="list">
+          <li><a href="#">new</a></li>
+          <li><a href="#">past</a></li>
+          <li><a href="#">comments</a></li>
+          <li><a href="#">ask</a></li>
+          <li><a href="#">show</a></li>
+          <li><a href="#">jobs</a></li>
+          <li><a href="#">submit</a></li>
+        </ul>
+      </div>
+      <a href="#" class="login-link">login</a>
+    </nav>
+  </header>
+
+  <main>
+    <ol class="stories-list">
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">1.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Airfoil</a>
+            <span class="domain">(ciechanow.ski)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">1148 points</span> by <a href="#" class="user">todsauntoli</a>
+            <span class="age">4 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">115&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">2.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Amazon lobbyists to be banned from European parliament</a>
+            <span class="domain">(uni-europa.org)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">42 points</span> by <a href="#" class="user">anigbrowl</a>
+            <span class="age">16 minutes ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">8&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">3.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">SuperTux</a>
+            <span class="domain">(github.com/supertux)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">61 points</span> by <a href="#" class="user">florangsome</a>
+            <span class="age">1 hour ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">13&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">4.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">A Pure Programming Language</a>
+            <span class="domain">(agrest.github.io)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">88 points</span> by <a href="#" class="user">dub</a>
+            <span class="age">2 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">4&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">5.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Testing the F-35C Tailhook</a>
+            <span class="domain">(the-engi-nerd.github.io)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">124 points</span> by <a href="#" class="user">aksargi</a>
+            <span class="age">5 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">101&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">6.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Ant Geopolitics</a>
+            <span class="domain">(aeon.co)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">162 points</span> by <a href="#" class="user">romaintailhurst</a>
+            <span class="age">7 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">61&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story job-story">
+        <div class="story-vote">
+          <span class="rank">7.</span>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Tesorio (YC S15) Is Hiring a Head of Infrastructure (100% Remote)</a>
+            <span class="domain">(tesorio.com)</span>
+          </div>
+          <div class="story-meta">
+            <span class="age">1 hour ago</span> |
+            <a href="#" class="action">hide</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">8.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">The /unblock API from Browserless: dodging bot detection as a service</a>
+            <span class="domain">(browserless.io)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">75 points</span> by <a href="#" class="user">keeponmovin</a>
+            <span class="age">3 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">66&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">9.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">I turned my open-source project into a full-time business</a>
+            <span class="domain">(emailengine.app)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">472 points</span> by <a href="#" class="user">andrekb</a>
+            <span class="age">11 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">185&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">10.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">SpaceX discloses cause of Starship anomalies as it clears an FAA hurdle</a>
+            <span class="domain">(arstechnica.com)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">564 points</span> by <a href="#" class="user">Osiris30</a>
+            <span class="age">6 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">97&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">11.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Blazer: Business intelligence made simple</a>
+            <span class="domain">(github.com/ankane)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">124 points</span> by <a href="#" class="user">tosh</a>
+            <span class="age">7 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">27&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">12.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Apple cancels work on electric car, shifts team to generative AI</a>
+            <span class="domain">(bloomberg.com)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">405 points</span> by <a href="#" class="user">dzolemk</a>
+            <span class="age">2 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">416&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">13.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Synthetic data generation for tabular data</a>
+            <span class="domain">(github.com/sdv-dev)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">45 points</span> by <a href="#" class="user">sladadebr</a>
+            <span class="age">2 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">1&nbsp;comment</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">14.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Show HN: Mountaineer &#8211; Webapps in Python and React</a>
+            <span class="domain">(github.com/piercefreeman)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">82 points</span> by <a href="#" class="user">cyfux</a>
+            <span class="age">6 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">93&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">15.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Show HN: I built an open-source data copy tool called ingestr</a>
+            <span class="domain">(github.com/bruin-data)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">78 points</span> by <a href="#" class="user">karakanb</a>
+            <span class="age">6 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">27&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">16.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Dracula&#8217;s Biggest Mistake</a>
+            <span class="domain">(ayjay.org)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">26 points</span> by <a href="#" class="user">chesterfield</a>
+            <span class="age">2 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">24&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">17.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Consider the Pawpaw</a>
+            <span class="domain">(beltmag.com)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">48 points</span> by <a href="#" class="user">houltbroke</a>
+            <span class="age">1 hour ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">48&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">18.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Why time seems to pass faster as we age</a>
+            <span class="domain">(invertedpassion.com)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">35 points</span> by <a href="#" class="user">parachopura</a>
+            <span class="age">11 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">138&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">19.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">The Second Golden Age of Emacs</a>
+            <span class="domain">(batsov.com)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">82 points</span> by <a href="#" class="user">cosuetmrivami</a>
+            <span class="age">9 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">39&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="story">
+        <div class="story-vote">
+          <span class="rank">20.</span>
+          <button class="upvote" aria-label="Upvote">&#9650;</button>
+        </div>
+        <div class="story-content">
+          <div class="story-title">
+            <a href="#" class="title-link">Social Media First Amendment Cases</a>
+            <span class="domain">(lawfaremedia.org)</span>
+          </div>
+          <div class="story-meta">
+            <span class="score">35 points</span> by <a href="#" class="user">Maelanta</a>
+            <span class="age">7 hours ago</span> |
+            <a href="#" class="action">hide</a> |
+            <a href="#" class="comments">140&nbsp;comments</a>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+
+    <footer class="page-footer">
+      <nav aria-label="Pagination">
+        <a href="#">More</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
